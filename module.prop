@@ -1,0 +1,6 @@
+id=s20_wifi_fix
+name=Samsung S20 series WI-FI fix
+version=v1.1
+versionCode=1
+author=koshka_ganst3r (4PDA: Djeckpot6353/Koffeworld)
+description=Initializes QCA6390 Wi-Fi driver (/sys/kernel/boot_wlan/boot_wlan) on boot for S20 series. Tested on r8s (s20 fe exynos).
