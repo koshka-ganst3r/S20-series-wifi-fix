@@ -4,4 +4,7 @@ this module created to boot **QCA6390** WIFI driver used on samsung S20 series w
 
 # Downloads
 *Repository doesn't has releases in "releases" page.*
-To download module click **Code -> Download ZIP** on github.
+To download module click **Code -> Download ZIP** on github. 
+
+## note
+if your root manager can't install this module, unzip the archive and pack "module.prop", "service.sh" to archive root
